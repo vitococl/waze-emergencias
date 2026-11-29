@@ -1,0 +1,26 @@
+name: waze_emergency_response
+description: Aplicación Flutter para servicios de emergencia con mapa base de Waze y feed configurable de Waze Partner Hub.
+publish_to: 'none'
+version: 1.2.1+5
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  http: ^1.2.2
+  geolocator: ^13.0.2
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.3.3
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
